@@ -20,14 +20,14 @@
 
 ### Specification Development
 
- * [x] Develop language specification framework 
+ * [ ] Develop language specification framework 
 
      * [x] Define scope and purpose
      * [x] Initial specification of XML conversion rules
      * [ ] Initial specification of Structured data and type representation and rules
      * [ ] Specification of Application and computer language specific features and options
  
-* [x] Refine and finalise language specification 
+* [ ] Refine and finalise language specification 
 
      * [ ] Finalise scope and features to be included or excluded
      * [ ] Review and stress test underlying XML conversion and mapping rules
