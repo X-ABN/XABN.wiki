@@ -8,7 +8,7 @@ Welcome to the XABN wiki! <br>
 [Examples](https://github.com/X-ABN/XABN/wiki/Examples) — Examples of XABN data and conversion to other formats <br>
 <br>
 [Website](https://XABN.org) — XABN.org <br>
-[YouTube](https://https://www.youtube.com/@X-ABN) — XABN - YouTube channel <br>
-[Facebook](https:https://www.facebook.com/XABN0) — XABN - Facebook page <br>
+[YouTube](https://www.youtube.com/@X-ABN) — XABN - YouTube channel <br>
+[Facebook](https://www.facebook.com/XABN0) — XABN - Facebook page <br>
 
 
