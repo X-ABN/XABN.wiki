@@ -31,3 +31,5 @@ ${\color{blue}ᐳᐸ/peopleListᐳ }$  <br>
 
 ## Detailed Information:
 
+[Syntax summary](https://github.com/X-ABN/XABN/blob/main/Resources/Documents/Syntax_Summary.md)
+
